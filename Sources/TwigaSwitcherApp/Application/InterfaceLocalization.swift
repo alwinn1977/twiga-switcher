@@ -29,7 +29,7 @@ public enum InterfaceText: String, CaseIterable, Sendable {
     case enableAutomaticCorrection, requestPermissions, openPrivacySettings, restartMonitor
     case enableSwitching, switchingMode, automaticMode, hotkeysOnlyMode, hotkeysOnlyActive, hotkeysOnlyPaused
     case dictionaries, rules, settings, dictionariesMenu, rulesMenu, settingsMenu, quit
-    case about, aboutDescription, aboutVersion, aboutBuild
+    case about, aboutDescription, aboutVersion, aboutBuild, experimentalUniversalBuild
     case aboutLicense, aboutLicenseNotice
     case alwaysCorrect, neverCorrect
     case language, languageChoice, systemLanguage, russianLanguage, englishLanguage
@@ -53,6 +53,7 @@ public enum InterfaceText: String, CaseIterable, Sendable {
     case builtInComputerTermsUnavailable, disabledUnreadableDictionary, disabledCorruptDictionary
     case errorWithDetail
     case permissionsSection, permissionsHelp, accessibility, accessibilityHelp, inputMonitoring, inputMonitoringHelp
+    case intelInputMonitoringWarning
     case granted, missing, requestAccess, openSystemSettings, checkAgain, setupPermissions
     case applications, applicationsHelp, standardMode, disabledMode, compatibilityMode, compatibilityWarning
     case uncheckedMode, uncheckedWarning

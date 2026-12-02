@@ -232,6 +232,13 @@ public final class AppController: ObservableObject {
 
     public var displayLanguage: DisplayLanguage { interfaceLanguage.resolve() }
 
+    static let isExperimentalUniversalBuild = Bundle.main.object(forInfoDictionaryKey: "TwigaExperimentalUniversalBuild") as? Bool == true
+
+    var experimentalBuildLabel: String? {
+        guard Self.isExperimentalUniversalBuild else { return nil }
+        return InterfaceText.experimentalUniversalBuild.localized(displayLanguage)
+    }
+
     public func setInterfaceLanguage(_ language: InterfaceLanguage) {
         interfaceLanguage = language
         defaults.set(language.rawValue, forKey: "interfaceLanguage")

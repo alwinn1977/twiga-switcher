@@ -1,6 +1,7 @@
 Twiga Switcher — установка / Installation
 
 Русский
+Для Mac с M1 и новее рекомендуется основная сборка для Apple Silicon (arm64).
 1. Перетащите Twiga Switcher.app в папку Applications (Программы).
 2. Извлеките образ диска и запустите приложение из «Программ».
 3. Если macOS блокирует запуск, после первой попытки откройте
@@ -20,6 +21,7 @@ Twiga Switcher — установка / Installation
 После обновления приложения может потребоваться выдать доступы заново.
 
 English
+For Macs with M1 or newer chips, the Apple Silicon (arm64) build is recommended.
 1. Drag Twiga Switcher.app onto Applications.
 2. Eject the disk image and launch the app from Applications.
 3. If macOS blocks the first launch, open System Settings → Privacy &

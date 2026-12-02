@@ -23,6 +23,7 @@
 "interface.aboutDescription" = "Автоматически исправляет слова и фразы, набранные в неверной русской или английской раскладке. Весь текст обрабатывается локально на вашем Mac.";
 "interface.aboutVersion" = "Версия %@";
 "interface.aboutBuild" = "Сборка %@";
+"interface.experimentalUniversalBuild" = "Экспериментальная универсальная сборка";
 "interface.aboutLicense" = "Лицензия GNU GPLv3";
 "interface.aboutLicenseNotice" = "Свободное ПО: можно изменять и распространять по GNU GPL версии 3. Предоставляется без каких-либо гарантий. Ответственность ограничена в пределах, допускаемых законом; см. разделы 15–17 лицензии.";
 "interface.quit" = "Завершить Twiga Switcher";
@@ -106,6 +107,7 @@
 "interface.accessibilityHelp" = "Проверяет активное поле и вводит исправленный текст.";
 "interface.inputMonitoring" = "Мониторинг ввода";
 "interface.inputMonitoringHelp" = "Читает нажатия клавиш, чтобы определить неверную раскладку.";
+"interface.intelInputMonitoringWarning" = "На Mac с Intel вручную проверьте, что в «Системные настройки → Конфиденциальность и безопасность → Мониторинг ввода» включён переключатель Twiga Switcher (Experimental Universal). Приложение может ошибочно показывать «Разрешён». Без этого доступа могут не работать автопереключение и горячие клавиши.";
 "interface.granted" = "Разрешён";
 "interface.missing" = "Не разрешён";
 "interface.requestAccess" = "Запросить доступ";

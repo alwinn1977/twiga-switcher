@@ -20,6 +20,9 @@ struct AboutView: View {
             VStack(spacing: 6) {
                 Text("Twiga Switcher")
                     .font(.title.bold())
+                if let label = controller.experimentalBuildLabel {
+                    Text(label).font(.headline)
+                }
                 if let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String {
                     Text(InterfaceText.aboutVersion.localized(language, version))
                         .foregroundStyle(.secondary)

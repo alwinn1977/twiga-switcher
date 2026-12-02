@@ -167,7 +167,12 @@ struct ShortcutSettingsView: View {
     }
 
     private func permissionRow(_ kind: PermissionKind, granted: Bool) -> some View {
-        VStack(alignment: .leading, spacing: 4) {
+        #if arch(x86_64)
+        let needsManualCheck = kind == .inputMonitoring && AppController.isExperimentalUniversalBuild
+        #else
+        let needsManualCheck = false
+        #endif
+        return VStack(alignment: .leading, spacing: 4) {
             HStack {
                 Text((kind == .accessibility ? InterfaceText.accessibility : .inputMonitoring).localized(language))
                     .fontWeight(.medium)
@@ -181,9 +186,15 @@ struct ShortcutSettingsView: View {
             Text((kind == .accessibility ? InterfaceText.accessibilityHelp : .inputMonitoringHelp).localized(language))
                 .font(.caption)
                 .foregroundStyle(.secondary)
-            if !granted {
+            if needsManualCheck {
+                Label(InterfaceText.intelInputMonitoringWarning.localized(language), systemImage: "exclamationmark.triangle")
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            if !granted || needsManualCheck {
                 HStack {
-                    Button(InterfaceText.requestAccess.localized(language)) { controller.requestPermission(kind) }
+                    if !granted {
+                        Button(InterfaceText.requestAccess.localized(language)) { controller.requestPermission(kind) }
+                    }
                     Button(InterfaceText.openSystemSettings.localized(language)) { controller.openPermissionSettings(kind) }
                 }
             }

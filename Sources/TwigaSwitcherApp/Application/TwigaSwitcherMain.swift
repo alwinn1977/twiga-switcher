@@ -12,7 +12,7 @@ struct TwigaSwitcherMain: App {
                 .environment(\.locale, controller.displayLanguage.locale)
         } label: {
             Image(nsImage: MenuBarIcon.image(for: controller.state))
-                .accessibilityLabel("Twiga Switcher")
+                .accessibilityLabel(Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String ?? "Twiga Switcher")
                 .accessibilityValue(controller.statusTitle)
         }
         Window(InterfaceText.dictionaries.localized(controller.displayLanguage), id: "dictionaries") {
@@ -42,6 +42,9 @@ private struct TwigaSwitcherMenu: View {
     private var language: DisplayLanguage { controller.displayLanguage }
 
     var body: some View {
+        if let label = controller.experimentalBuildLabel {
+            Text(label)
+        }
         Text(controller.statusTitle)
         Toggle(InterfaceText.enableSwitching.localized(language), isOn: Binding(
             get: { controller.isEnabled },

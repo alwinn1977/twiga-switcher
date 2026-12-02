@@ -23,6 +23,7 @@
 "interface.aboutDescription" = "Automatically corrects words and phrases typed in the wrong Russian or English keyboard layout. All text is processed locally on your Mac.";
 "interface.aboutVersion" = "Version %@";
 "interface.aboutBuild" = "Build %@";
+"interface.experimentalUniversalBuild" = "Experimental universal build";
 "interface.aboutLicense" = "GNU GPLv3 License";
 "interface.aboutLicenseNotice" = "Free software: you may modify and redistribute it under GNU GPL version 3. Provided without any warranty. Liability is limited to the extent permitted by law; see sections 15–17 of the license.";
 "interface.quit" = "Quit Twiga Switcher";
@@ -106,6 +107,7 @@
 "interface.accessibilityHelp" = "Checks the focused field and sends corrected text.";
 "interface.inputMonitoring" = "Input Monitoring";
 "interface.inputMonitoringHelp" = "Reads keystrokes so a wrong layout can be detected.";
+"interface.intelInputMonitoringWarning" = "On an Intel Mac, manually check that Twiga Switcher (Experimental Universal) is enabled in System Settings → Privacy & Security → Input Monitoring. The app can incorrectly report Granted. Without this permission, automatic switching and keyboard shortcuts may fail.";
 "interface.granted" = "Granted";
 "interface.missing" = "Not granted";
 "interface.requestAccess" = "Request Access";
